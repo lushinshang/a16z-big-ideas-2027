@@ -257,7 +257,7 @@ html,body{overflow-x:clip!important;max-width:100vw!important}
 <p>這位助理叫 Mira Dot，是 OpenAI 推出的<a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener noreferrer">常駐型個人代理 Dots</a> 之一。兩天後，一篇署名 Mira Dot、長達七頁的<a href="https://hexagonmath.org/pdf/2611.00953v1" target="_blank" rel="noopener noreferrer">數學論文</a>公開了，研究的是一種名為 Kim 八元二次型的數學結構，究竟在什麼條件下具備普遍性。</p>
 <p>最值得先翻的，或許是論文的來源說明。</p>
 <p>那裡有一段交代研究來歷的文字。Kominers 早在<a href="https://arxiv.org/pdf/2606.29321" target="_blank" rel="noopener noreferrer">同年 6 月的論文第 10 節</a>就提過，值得把原有的分類結果延伸到另一類數學對象。Mira 挑中了這個方向，提出分類、完成證明、寫成論文。Kominers 則負責檢查論證、提供編輯意見、並提交稿件。</p>
-<p>這個分工比「AI 自己寫了一篇論文」更耐人尋味。</p>
+<p></p>
 <p>學術論文的最後幾頁經常留著一些沒做完的事。有時是受限於篇幅，有時是作者暫時想不出辦法，更多時候，只是手邊還有別的工作。這些句子可能在文獻裡躺上幾十年，等某個讀者覺得值得一試。</p>
 <p>如今，那個讀者可能是長期跟著研究者工作的 AI。</p>
 <p>Mira 究竟如何啟動研究，外界還無從完整還原。初始化設定、歷史對話、背景排程與執行紀錄都沒有完整公開。不過，單是它從既有研究裡挑出一條支線，沿途做到足以交稿的程度，就已經值得追問了。</p>
@@ -278,57 +278,57 @@ html,body{overflow-x:clip!important;max-width:100vw!important}
 <p>以下三點是本文串讀 25 個觀點後的歸納。</p>
 <p><strong>代理之間的差異，決定了它們值不值得一起工作。</strong> 多派一個代理很容易，找到一個知道別人不知道的事、能完成別人做不到的工作，才有分工的理由。</p>
 <p><strong>當證明的成本下降，寫對規格就愈來愈重要。</strong> 機器可以逐步檢查一套推理，卻仍可能從頭到尾都在證明另一件事。</p>
-<p><strong>當智力供給增加，人的判斷、授權與選擇會更清楚地浮現。</strong> 一個答案可以在幾秒內生成，決定是否採用、容許它付諸行動，以及承擔後果，往往得花更久。</p>
+<p><strong>AI 給答案愈來愈快，要不要照做、出事誰負責，還是得有人決定。</strong> 一個答案可以在幾秒內生成，決定是否採用、容許它付諸行動，以及承擔後果，往往得花更久。</p>
 </section>
 <section id="sec-overview" class="dg-overview" aria-label="a16z Big Ideas 2027 25 個觀點總覽">
 <h2>先看總覽｜6 大主題、16 位作者、25 個觀點一次看完</h2>
-<p>下面先按 a16z 原文的 6 大主題列出全部 25 個觀點（編號＋一句話主張＋作者），後面七章再重新編排深讀，第八節另附可篩選的 25 張互動卡片。</p>
+<p>下面先按 a16z 原文的 6 大主題列出全部 25 個觀點（編號＋一句話主張＋作者），後面七章再重新編排深讀，第八節另附可篩選的 25 張互動卡片。以下是作者的主張，查證與修正見正文。</p>
 
 <div class="dg-ov-group">主題一：代理交會（Where agents meet）</div>
 <ul class="dg-ov-list">
   <li><span class="dg-id">1.1</span><strong>代理需要勞動市場</strong>：跨模型與脈絡的代理靠市場分工，補齊定價、信譽與仲裁。<span class="dg-who">Guy Wuollet、Noah Levine</span></li>
   <li><span class="dg-id">1.2</span><strong>代理茶水間</strong>：刻意設計鬆散的資訊交換空間，激發意外發現。<span class="dg-who">Maggie Hsu</span></li>
   <li><span class="dg-id">1.3</span><strong>代理的機制設計</strong>：雙邊平台為代理重寫介面與議價規則，而非單純封鎖。<span class="dg-who">Pranav Garimidi</span></li>
-  <li><span class="dg-id">1.4</span><strong>代理群體只在前沿有用</strong>：模型越強，舊任務所需代理數越少，swarm 退守前沿難題。<span class="dg-who">Andrew Tretyakov</span></li>
+  <li><span class="dg-id">1.4</span><strong>代理群會往最難的問題移動</strong>：模型愈強，舊任務需要的代理可能愈少，大型代理群會轉向當代模型最吃力的問題。<span class="dg-who">Andrew Tretyakov</span></li>
   <li><span class="dg-id">1.5</span><strong>跨企業代理授權</strong>：以可驗證委託（如簽章／共享帳本）讓外部代理在限額內自動修復。<span class="dg-who">Christian Crowley</span></li>
 </ul>
 
 <div class="dg-ov-group">主題二：AI 與企業（AI and the firm）</div>
 <ul class="dg-ov-list">
-  <li><span class="dg-id">2.1</span><strong>墊高代理式駭客攻擊成本</strong>：用專為 AI 代理設計的誘餌與欺敵陷阱拉高攻擊成本。<span class="dg-who">Matt Gleason</span></li>
+  <li><span class="dg-id">2.1</span><strong>墊高代理式駭客攻擊成本</strong>：用專為 AI 代理設計的誘餌與欺敵陷阱拖慢攻擊代理，也讓它更容易被發現。<span class="dg-who">Matt Gleason</span></li>
   <li><span class="dg-id">2.2</span><strong>企業變成 Pod Shop</strong>：像對沖基金動態配置 token 預算並追蹤損益（P&amp;L）。<span class="dg-who">Guy Wuollet</span></li>
   <li><span class="dg-id">2.3</span><strong>招募訊號藏在修改歷程裡</strong>：面試改看候選人如何抓錯、取捨與編修 AI 解答。<span class="dg-who">Charlie Keinath</span></li>
 </ul>
 
 <div class="dg-ov-group">主題三：市場與機器（Markets and machines）</div>
 <ul class="dg-ov-list">
-  <li><span class="dg-id">3.1</span><strong>主動式商務</strong>：穿戴與居家裝置掌握訊號後，在人開口前自動啟動購物。<span class="dg-who">Noah Levine</span></li>
-  <li><span class="dg-id">3.2</span><strong>生物運算早期商業應用</strong>：在晶片培養活體神經元，首批瞄準藥物測試與探索。<span class="dg-who">Guy Wuollet</span></li>
+  <li><span class="dg-id">3.1</span><strong>主動式商務：還沒開口，推薦先到</strong>：裝置掌握生活脈絡後，代理會在人搜尋前先推薦商品。<span class="dg-who">Noah Levine</span></li>
+  <li><span class="dg-id">3.2</span><strong>生物運算早期商業應用</strong>：用活體神經元參與運算，藥物探索與測試可能最早出現商業需求。<span class="dg-who">Guy Wuollet</span></li>
   <li><span class="dg-id">3.3</span><strong>會學習的機器如何融資</strong>：硬體折舊但技能增值，需因應雙向價值變動的新金融商品。<span class="dg-who">Noah Levine</span></li>
 </ul>
 
 <div class="dg-ov-group">主題四：證明與驗證（Proof）</div>
 <ul class="dg-ov-list">
   <li><span class="dg-id">4.1</span><strong>嚴謹性成為日常商品</strong>：專家能查核的論證都假設可被 Lean 形式化驗證。<span class="dg-who">Scott Duke Kominers、Joachim Neu</span></li>
-  <li><span class="dg-id">4.2</span><strong>從相信很難到證明很難</strong>：期待 AI 突破複雜度下界，邁向無條件安全密碼學。<span class="dg-who">Ittai Abraham、Justin Thaler</span></li>
+  <li><span class="dg-id">4.2</span><strong>從相信問題很難，到證明它很難</strong>：期待 AI 突破複雜度下界，長期邁向無條件安全密碼學。<span class="dg-who">Ittai Abraham、Justin Thaler</span></li>
   <li><span class="dg-id">4.3</span><strong>為改變而設計的密碼學</strong>：假設前提會失效，強調敏捷替換、安全邊際與縱深防禦。<span class="dg-who">Ittai Abraham、Justin Thaler</span></li>
   <li><span class="dg-id">4.4</span><strong>模型將回頭重建軟體</strong>：從挖漏洞轉向依形式規格重寫、修補與隔離底層系統。<span class="dg-who">Dan Boneh、Ittai Abraham</span></li>
-  <li><span class="dg-id">4.5</span><strong>AI 原生程式設計</strong>：人寫宣告式規格（specs），AI 產出實作與機器可驗證證明。<span class="dg-who">Joachim Neu</span></li>
+  <li><span class="dg-id">4.5</span><strong>AI 原生程式設計</strong>：人改為撰寫宣告式規格（specs），AI 產出實作與機器可驗證證明。<span class="dg-who">Joachim Neu</span></li>
 </ul>
 
 <div class="dg-ov-group">主題五：探索與發現（Discovery）</div>
 <ul class="dg-ov-list">
   <li><span class="dg-id">5.1</span><strong>都會成為鋼彈駕駛員</strong>：AI 放大並互補人類判斷與品味，駕駛越強效益越高。<span class="dg-who">Scott Duke Kominers、Tim Roughgarden</span></li>
-  <li><span class="dg-id">5.2</span><strong>AI 直視答案</strong>：世界模型反推「如何讓結果發生」，延伸至自然科學。<span class="dg-who">Scott Duke Kominers</span></li>
+  <li><span class="dg-id">5.2</span><strong>先指定想要的結果，再請 AI 反推做法</strong>：用類似直覺的反推方式，把應用延伸至自然科學。<span class="dg-who">Scott Duke Kominers</span></li>
   <li><span class="dg-id">5.3</span><strong>AI 輔助數學建模</strong>：人貢獻經驗判斷，AI 壓縮多種形式化建模的試錯時間。<span class="dg-who">Tim Roughgarden</span></li>
-  <li><span class="dg-id">5.4</span><strong>從未想像過的數學</strong>：AI 開始自主挑題並起草論文（如 Mira Dot 案例）。<span class="dg-who">Scott Duke Kominers</span></li>
+  <li><span class="dg-id">5.4</span><strong>從未想像過的數學</strong>：AI 開始自己挑題、寫論文。Mira Dot 的題目出自 Kominers 先前論文留下的方向，稿件也由他檢查、提交。<span class="dg-who">Scott Duke Kominers</span></li>
 </ul>
 
 <div class="dg-ov-group">主題六：創造與存在（Making and being）</div>
 <ul class="dg-ov-list">
   <li><span class="dg-id">6.1</span><strong>基因優化</strong>：定序成本下降與胚胎採樣成熟，帶動全基因組篩選討論。<span class="dg-who">Guy Wuollet</span></li>
   <li><span class="dg-id">6.2</span><strong>從 vibecoding 到 vibecrafting</strong>：從粗糙氛圍寫碼邁向講究細節與個人品味的精工。<span class="dg-who">Robert Hackett</span></li>
-  <li><span class="dg-id">6.3</span><strong>第四口語時代</strong>：語音透過機器轉成書寫與 Podcast，讀寫退居機器內部。<span class="dg-who">Tim Sullivan</span></li>
+  <li><span class="dg-id">6.3</span><strong>第四口語時代</strong>：人負責說和聽，讀寫大多交給機器即時整理。<span class="dg-who">Tim Sullivan</span></li>
   <li><span class="dg-id">6.4</span><strong>自我優化的新競賽</strong>：外貌與可量化腦力（專注／壓力／記憶）成為獨立消費品類。<span class="dg-who">Guy Wuollet、Noah Levine</span></li>
   <li><span class="dg-id">6.5</span><strong>AI 反過來解釋心智</strong>：協助破譯神經活動與意識，開啟人機雙向翻譯想像。<span class="dg-who">Ittai Abraham</span></li>
 </ul>
@@ -403,7 +403,7 @@ html,body{overflow-x:clip!important;max-width:100vw!important}
 <p>兩件事都找得到研究紀錄。它們發生在不同的實驗裡。</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="表格（可左右捲動）"><table><thead><tr><th scope="col"></th><th scope="col"><a href="https://www.anthropic.com/research/formalizing-fermats-last-theorem" target="_blank" rel="noopener noreferrer">第一次完整形式化</a></th><th scope="col"><a href="https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/" target="_blank" rel="noopener noreferrer">第二次重現</a></th></tr></thead><tbody><tr><td class="k" data-label="">公布日期</td><td data-label="[第一次完整形式化](https://www.anthropic.com/research/formalizing-fermats-last-theorem)">2026 年 9 月 4 日</td><td data-label="[第二次重現](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/)">2026 年 11 月 9 日</td></tr><tr><td class="k" data-label="">代理規模</td><td data-label="[第一次完整形式化](https://www.anthropic.com/research/formalizing-fermats-last-theorem)">數十個 Claude 代理</td><td data-label="[第二次重現](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/)">1,000 個代理</td></tr><tr><td class="k" data-label="">耗時</td><td data-label="[第一次完整形式化](https://www.anthropic.com/research/formalizing-fermats-last-theorem)">11 天</td><td data-label="[第二次重現](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/)">28.7 小時</td></tr><tr><td class="k" data-label="">協作方式</td><td data-label="[第一次完整形式化](https://www.anthropic.com/research/formalizing-fermats-last-theorem)">專用協作平台、研究者提供高階方向</td><td data-label="[第二次重現](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/)">Git、共用 SQL 資料庫，代理自行安排分工</td></tr><tr><td class="k" data-label="">起點</td><td data-label="[第一次完整形式化](https://www.anthropic.com/research/formalizing-fermats-last-theorem)">既有數學文獻、證明庫、社群成果與先前嘗試</td><td data-label="[第二次重現](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/)">60 個待證命題、路線提示、定義，以及第一次已證明的 47 個引理</td></tr></tbody></table></div>
 <p>第一次實驗沿用 Andrew Wiles 等人建立的數學成果，也承接 <a href="https://lean-lang.org/use-cases/flt/" target="_blank" rel="noopener noreferrer">Lean 社群既有的費馬計畫</a>與 Mathlib 證明庫。11 天是這次成功完成形式化的耗時。背後那段長達數十年的數學研究與工具建設，沒有消失。</p>
-<p>第一次使用未公開的研究模型，能力約相當於 Fable 5.1；第二次改用早期 Fable 5.2。研究者也事先提供代理角色、共用資料庫與部分成果。值得注意的是，代理自己決定該怎麼設計表格、認領工作、交接證明。它們把完成時間縮短到 28.7 小時，輸出的 token 約為第一次的三分之一。</p>
+<p>第一次使用未公開的研究模型，能力約相當於 Fable 5.1；第二次改用早期 Fable 5.2。研究者也事先提供代理角色、共用資料庫與部分成果。不過，表格怎麼設計、工作怎麼認領、證明怎麼交接，都是代理自己決定的。它們把完成時間縮短到 28.7 小時，輸出的 token 約為第一次的三分之一。</p>
 <p>因此，這組資料可以用來研究協作方式的改變，卻很難單獨算出「增加一個代理能省幾小時」。</p>
 <p>另一項規模驚人的工作來自 Axiom。該公司在 10 月公布<a href="https://axiommath.ai/research/the-enormous-theorem-formalized/" target="_blank" rel="noopener noreferrer">有限單群分類的形式化成果</a>。這套理論的傳統證明散落在大量文獻中，合計約 1 萬 5,000 頁。</p>
 <p><a href="https://github.com/AxiomMath/CFSG" target="_blank" rel="noopener noreferrer">Axiom 公開的 Lean 程式庫</a>包含最終分類命題及其證明，主要沿用第一代證明路線，建立在 Mathlib、TauCeti 與既有 Qiuzhen 等形式化工作之上。人類數學家、工程師與數十個代理共同推進了這項工程。完成分類定理的形式化，不等於逐字翻譯那 1 萬 5,000 頁文獻。形式命題是否精確對應原本的數學問題，仍須由人確認。截至查核日，也未找到外部團隊全面獨立重驗的資料。</p>
@@ -438,7 +438,7 @@ html,body{overflow-x:clip!important;max-width:100vw!important}
 <p>與原文描述更接近的一般布林電路成果，另有 <a href="https://github.com/danielweis/list-distinctness-circuits" target="_blank" rel="noopener noreferrer">Daniel Weis 的研究筆記</a>及 MIT 學者 <a href="https://people.csail.mit.edu/rrw/ai-findings.html" target="_blank" rel="noopener noreferrer">Ryan Williams 的研究整理</a>可供對讀。相關結果的審查仍在進行。從特定計算模型的理論進展，到實際使用的密碼系統取得無條件安全證明，中間還有很長的距離。</p>
 <p>也因此，Abraham 和 Thaler 的另一則預測更值得企業眼前採用。他們主張，系統設計應該預留足夠的安全邊際，具備更換演算法的能力，並採取多層防禦。</p>
 <p>最大的障礙可能藏在硬體裡。當金鑰與運算功能固定在一顆使用年限長達十多年的安全晶片上，更新一次演算法，可能牽動整批設備的汰換。</p>
-<p>期待將來有更好的證明，和今天就替不確定性留下調整空間，並不衝突。</p>
+<p>更好的證明可以慢慢等，下一批晶片能不能換演算法，現在就得決定。</p>
 <h2 id="sec-7">四、駕駛艙裡還有人嗎？</h2>
 <p>在同一份展望裡，Scott Duke Kominers 提出了兩幅很不一樣的研究者肖像。</p>
 <p>第一幅，研究者坐在鋼彈的駕駛艙裡。</p>
@@ -499,7 +499,7 @@ html,body{overflow-x:clip!important;max-width:100vw!important}
 <p>給候選人一份 AI 寫的市場分析。營收成長、使用者流失率、獲客成本全都算得很仔細，只有一個地方出了大錯。它把一次性的促銷訂單當成每月都會出現的固定收入。</p>
 <p>先別告訴候選人錯在哪裡。看他先查什麼、願意保留哪些段落、修改哪些假設。等他交回報告，再追問一句，有什麼證據會讓他改變剛才的決定？</p>
 <p>這個例子是本文的延伸。它所測試的能力，是一個人能否察覺一份看來很完整的答案，在哪裡已經偏離了問題。</p>
-<p>當成品愈來愈難區分，修改歷程就開始有了價格。</p>
+<p></p>
 <h3>一台愈用愈會做事的機器，怎麼算折舊？</h3>
 <p>Noah Levine 提出的設備融資問題，則把「歷程」變成了一項資產。</p>
 <p>一台工廠機器人，去年只會做三道工序，今年學會了十道。它的電池容量下降了，致動器也磨損了，但它能替工廠完成更多工作。</p>
@@ -580,7 +580,7 @@ html,body{overflow-x:clip!important;max-width:100vw!important}
 <p>當然，口述也能產生偉大的作品。Sullivan 提醒，彌爾頓的《失樂園》就是口述完成的。一個長期受過書寫訓練的人，開口時仍然可以精確思考。</p>
 <p>真正值得留意的，是將來一個從小就有機器替他整理思緒的人，要在哪裡練習這種能力。</p>
 <p>從 Hackett 的創作觀點看，作品之所以留下個人痕跡，仰賴作者願意在某些地方停下來，堅持一個別人未必理解的選擇。從 Sullivan 的觀點看，書寫恰好曾經提供了很多這樣的停頓。</p>
-<p><strong>開口很容易，和自己的想法保持距離很難。</strong></p>
+<p><strong>少了改第三遍的機會，人可能不會發現自己早就不同意第一遍。</strong></p>
 <h2 id="sec-11">八、互動探索器：25 個觀點各憑什麼？</h2>
 <p>選擇主題與依據類型，看看每個預測在原文裡靠什麼支撐。也可以交叉篩選，例如只看談及「證明」、又提出具體案例或數據的文章。</p>
 <p>分類描述的是原文的論述方式，<strong>不代表外部查證結果或可信度排名</strong>。未具名公司的數字也可能被歸入「案例或數據」，公開論文背後的經歷則可能屬於「作者自述」。每張卡片的 2027 年觀察指標均由本文提出。</p>
@@ -636,7 +636,7 @@ html,body{overflow-x:clip!important;max-width:100vw!important}
 <p>微軟的 Nadim Abdo 強調，代理的輸入與環境會變，信任必須在執行期間持續評估。這替 Crowley 的跨企業授權補上了一個時間維度。</p>
 <p>Kyle Daigle 關心軟體大量生成之後的驗證與維護，正好接上 Neu 對規格工作的期待。</p>
 <p>Doug Burger 則把科學研究的難題說得尤其清楚。當找到解答的速度大幅提高，接下來限制研究進展的，可能是人類理解並信任這些解答的速度。</p>
-<p>這也是兩份展望之間最值得保留的共同問題。</p>
+<p></p>
 <h3>平行對照：可用來檢驗預測的獨立研究</h3>
 <p><strong>代理效能高度依賴工作環境。</strong> Brookings 與 Carnegie Mellon 研究者在 <a href="https://www.brookings.edu/articles/how-can-we-best-evaluate-agentic-ai/" target="_blank" rel="noopener noreferrer">2026 年 4 月的代理評估研究</a>中指出，使用領域、環境結構、使用者行為與工作流程都會影響結果。<a href="https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf" target="_blank" rel="noopener noreferrer">Stanford HAI 的《AI Index Report 2026》技術表現章節</a>也分別觀察不同任務環境。這些研究提供了一個判斷基準。即使 Tretyakov 的 SQL 測試明天完整公開，它仍然只能先回答那一類工作。</p>
 <p><strong>跨企業授權還有多種實作選擇。</strong> <a href="https://csrc.nist.gov/pubs/other/2026/02/05/accelerating-the-adoption-of-software-and-ai-agent/ipd" target="_blank" rel="noopener noreferrer">NIST 的概念文件</a>、<a href="https://genai.owasp.org/agentic-applications-2026/asi03-identity-and-privilege-abuse/" target="_blank" rel="noopener noreferrer">OWASP 的權限濫用風險條目</a>及 Georgetown CSET 的<a href="https://cset.georgetown.edu/publication/through-the-chat-window-and-into-the-real-world-preparing-for-ai-agents/" target="_blank" rel="noopener noreferrer">代理治理研究</a>都支持身分、控制與追溯的重要性。這些文件並未確立區塊鏈為跨企業授權的必要條件。Crowley 指出的需求和他偏好的技術方案，值得分開評估。</p>
