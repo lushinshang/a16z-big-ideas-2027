@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 920" role="img" aria-labelledby="t-az-am d-az-am">
+  <title id="t-az-am">權限跨公司，每一步都要能查驗</title>
+  <desc id="d-az-am">客戶公司授予精確權限給供應商的代理，接收系統核對授權範圍、期限與撤銷狀態後，決定放行部署或拒絕請求；底層為共享權限紀錄。</desc>
+  <style>
+    text { font-family: "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif; }
+    .bg { fill: #ffffff; }
+    .frame { fill: none; stroke: #c6d2dc; stroke-width: 2; }
+    .title { fill: #17212b; font-size: 32px; font-weight: 800; }
+    .sub { fill: #4a5a69; font-size: 22px; }
+    .box { fill: #f6f8fa; stroke: #1f5673; stroke-width: 2.2; }
+    .box-ok { fill: #f0f9f4; stroke: #1f6b4f; stroke-width: 2.2; }
+    .box-no { fill: #fdf2f2; stroke: #a3302b; stroke-width: 2.2; }
+    .bar { fill: #1f5673; }
+    .t { fill: #17212b; font-size: 25px; font-weight: 700; }
+    .ts { fill: #4a5a69; font-size: 21px; }
+    .t-ok { fill: #1f6b4f; font-size: 25px; font-weight: 800; }
+    .t-no { fill: #a3302b; font-size: 25px; font-weight: 800; }
+    .t-w { fill: #ffffff; font-size: 22px; font-weight: 700; }
+    .arr { stroke: #1f5673; stroke-width: 2.5; fill: none; }
+    .arr-ok { stroke: #1f6b4f; stroke-width: 2.5; fill: none; }
+    .arr-no { stroke: #a3302b; stroke-width: 2.5; fill: none; }
+    .s1 { animation: sf 0.3s 0s ease both; }
+    .s2 { animation: sf 0.3s 0.3s ease both; }
+    .s3 { animation: sf 0.3s 0.6s ease both; }
+    .s4 { animation: sf 0.35s 0.95s ease both; }
+    .s5 { animation: sf 0.4s 1.35s ease both; }
+    .note { fill: #4a5a69; font-size: 21px; }
+    @keyframes sf { from { opacity: 0.35; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .s1, .s2, .s3, .s4, .s5 { animation: none !important; opacity: 1 !important; }
+    }
+  </style>
+  <defs>
+    <marker id="azm-b" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5673"/></marker>
+    <marker id="azm-g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6b4f"/></marker>
+    <marker id="azm-r" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a3302b"/></marker>
+  </defs>
+  <rect class="bg" width="600" height="920" rx="8"/>
+  <rect class="frame" x="1" y="1" width="598" height="918" rx="8"/>
+  <text class="title" x="32" y="56">權限跨公司，</text>
+  <text class="title" x="32" y="96">每一步都要能查驗</text>
+  <text class="sub" x="32" y="132">可驗證委託的三方接力鏈</text>
+
+  <g class="s1">
+    <rect class="box" x="48" y="160" width="504" height="106" rx="8"/>
+    <text class="t" x="300" y="204" text-anchor="middle">1. 客戶公司</text>
+    <text class="ts" x="300" y="240" text-anchor="middle">授予精確權限・設定範圍與期限</text>
+  </g>
+  <g class="s2">
+    <line class="arr" x1="300" y1="266" x2="300" y2="298" marker-end="url(#azm-b)"/>
+    <rect class="box" x="48" y="302" width="504" height="106" rx="8"/>
+    <text class="t" x="300" y="346" text-anchor="middle">2. 供應商的代理</text>
+    <text class="ts" x="300" y="382" text-anchor="middle">調查線上事故・凌晨 3 點送出修復</text>
+  </g>
+  <g class="s3">
+    <line class="arr" x1="300" y1="408" x2="300" y2="440" marker-end="url(#azm-b)"/>
+    <rect class="box" x="48" y="444" width="504" height="106" rx="8"/>
+    <text class="t" x="300" y="488" text-anchor="middle">3. 接收系統</text>
+    <text class="ts" x="300" y="524" text-anchor="middle">核對授權範圍・檢查到期與撤銷</text>
+  </g>
+  <g class="s4">
+    <line class="arr-ok" x1="210" y1="550" x2="170" y2="584" marker-end="url(#azm-g)"/>
+    <rect class="box-ok" x="48" y="588" width="242" height="102" rx="8"/>
+    <text class="t-ok" x="169" y="630" text-anchor="middle">放行</text>
+    <text class="ts" x="169" y="666" text-anchor="middle">在限額內部署</text>
+
+    <line class="arr-no" x1="390" y1="550" x2="430" y2="584" marker-end="url(#azm-r)"/>
+    <rect class="box-no" x="310" y="588" width="242" height="102" rx="8"/>
+    <text class="t-no" x="431" y="630" text-anchor="middle">拒絕</text>
+    <text class="ts" x="431" y="666" text-anchor="middle">越權、到期或撤銷</text>
+  </g>
+  <g class="s5">
+    <rect class="bar" x="48" y="722" width="504" height="72" rx="8"/>
+    <text class="t-w" x="300" y="754" text-anchor="middle">共享權限紀錄</text>
+    <text class="t-w" x="300" y="782" text-anchor="middle" style="font-size:21px;font-weight:400;">原文主張可用區塊鏈（非唯一解）</text>
+  </g>
+  <text class="note" x="32" y="838">依 Christian Crowley 觀點重繪。簽章能</text>
+  <text class="note" x="32" y="868">查驗授權，不能保證修復本身正確。</text>
+</svg>
